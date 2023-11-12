@@ -17,28 +17,22 @@ En el equipo Brainstorm, adoptamos la metodología Scrum Master para optimizar n
 
 ## Asignacion de tareas
 ### Scrum Master de la Semana
+```ruby
+✔️Fernandez Gisela: Semana Uno
+✔️ Giunta Pilar: Semana Dos
+✔️ Garcia Fernando: Semana Tres
+✔️ Leone Franco: Semana Cuatro
+✔️ Mansilla Jimena: Semana Cinco
+✔️Castro Agustina: Semana Seis
+✔️ Dasilva Daniel: Semana Siete
+```
 
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
-- **Giunta Pilar:** 
-- **Semana:** [Segunda Semana]
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
+Durante la semana, el Scrum Master desempeña un papel crucial en la gestión del equipo y en la consecución de sus objetivos. Su responsabilidad principal es liderar las reuniones y asegurarse de que el equipo esté en condiciones para alcanzar sus metas. Para garantizar una ejecución efectiva.
 
-Durante su semana, el Scrum Master deberá liderar las reuniones, eliminar obstáculos y garantizar que el equipo esté en camino para alcanzar sus objetivos.
-Para comenzar a asignar las tareas correspondientes, primero debe estar asignado quien es el scrum master de esa semana, luego semanalmente se asigna las tareas dadas en esa semana
+El Scrum Master semanal, asume la responsabilidad de eliminar obstáculos y facilitar el progreso del equipo. Además, tiene la tarea de distribuir las labores específicas que deben abordarse durante esa semana. 
+
+Esta estructura proporciona una base organizativa sólida al establecer claramente las funciones del Scrum Master y la secuencia de asignación de tareas semanales, optimizando así la productividad y el cumplimiento de los objetivos del equipo.
+
 ## Integrantes
 
 ```ruby
