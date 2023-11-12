@@ -20,8 +20,8 @@ En el equipo Brainstorm, adoptamos la metodología Scrum Master para optimizar n
 
 - **Fernandez Gisela:** 
 - **Semana:** [Primera Semana]
-- **Fernandez Gisela:** 
-- **Semana:** [Primera Semana]
+- **Giunta Pilar:** 
+- **Semana:** [Segunda Semana]
 
 Durante su semana, el Scrum Master deberá liderar las reuniones, eliminar obstáculos y garantizar que el equipo esté en camino para alcanzar sus objetivos.
 Para comenzar a asignar las tareas correspondientes, primero debe estar asignado quien es el scrum master de esa semana, luego semanalmente se asigna las tareas dadas en esa semana
